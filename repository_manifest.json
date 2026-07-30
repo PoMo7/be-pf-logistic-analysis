@@ -1,0 +1,172 @@
+{
+  "project": "be-pf-logistic-analysis",
+  "version": "1.4",
+  "code_only": true,
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 853,
+      "sha256": "a35e6d8ccdd8ec79026ddf2342975b49754fad3c0424ba8ee0af59806fb65393"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 1548,
+      "sha256": "ed72bdb5c6964fb993bf3b999ae4abc7d0a631ab3c3457c335ee08c4fb2d120b"
+    },
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 304,
+      "sha256": "df47b96651de07d1f2f60cd731f0e313ba02a5f7a20b5a655f625ff5e8770d2d"
+    },
+    {
+      "path": "CODE_AUDIT.md",
+      "size_bytes": 2585,
+      "sha256": "76bf68865ce3c768ba270cd21939df8a55b2bd4c8ed8ac80c5c38ce4468afba9"
+    },
+    {
+      "path": "CV_PROFILE_TEXT.md",
+      "size_bytes": 1328,
+      "sha256": "3ed1f39da78af63cddc811d82fe0994e68880c391c511c111b8e3c0daf8a4e7e"
+    },
+    {
+      "path": "DATA_CONFIDENTIALITY.md",
+      "size_bytes": 1277,
+      "sha256": "74b8a8a7cf1723a1c6fc94d3807c1ebe1d16f38febfe95a979a0caf9fa5a250f"
+    },
+    {
+      "path": "FIX_SUMMARY.md",
+      "size_bytes": 1142,
+      "sha256": "26f2fb90485bd6552a9a3622a635a2cfc09e4f3e8a97103d1e83e22a06fd85a1"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 1069,
+      "sha256": "2e546e9b645e8fd1ee0f084f55728f8a403ccfaccbaf4aacd4cdb9613987180f"
+    },
+    {
+      "path": "PUBLISHING_INSTRUCTIONS.md",
+      "size_bytes": 2039,
+      "sha256": "b6cdeeea876dc40e26683402f4aa4c726ff36488eef50249fb724bbc0b44791a"
+    },
+    {
+      "path": "R/functions.R",
+      "size_bytes": 18175,
+      "sha256": "cab544a835eeedf7ed060980dc0bc8d6818d6b096592484b8c7e76f10e56745b"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 10632,
+      "sha256": "607dc186910187b15700fc1ba5509dc552cd37676c124a7c818690c5f6a504a1"
+    },
+    {
+      "path": "TESTING_AND_PUBLISHING_GUIDE.md",
+      "size_bytes": 6339,
+      "sha256": "fa472e9bf160c36f8ae9a5ee38c5684328cdaf184879241d8dc16e0a1663ad80"
+    },
+    {
+      "path": "be-pf-logistic-analysis.Rproj",
+      "size_bytes": 190,
+      "sha256": "826f654e0d0eee1ede4be6707d554e549d37d39cead057600e57ab3e11acccb4"
+    },
+    {
+      "path": "config.example.R",
+      "size_bytes": 1328,
+      "sha256": "15c3689b407b881e3dd97c4485f13a7183dc25cb2916436d072c74a4966219af"
+    },
+    {
+      "path": "data/README.md",
+      "size_bytes": 579,
+      "sha256": "618b0f0788c1ebca81dbbd03e8a8afe851d43d33dd9a44dabd1374200b8314c7"
+    },
+    {
+      "path": "data-raw/README.md",
+      "size_bytes": 1088,
+      "sha256": "9eea3e82863274adc444379840bb8a56473678808c7a4e41114e97cf487bf41d"
+    },
+    {
+      "path": "figures/README.md",
+      "size_bytes": 288,
+      "sha256": "e4f7f6af9cd1313a741502b0d116da987fd001fbe97032ae680c8ad626c3b4d4"
+    },
+    {
+      "path": "outputs/README.md",
+      "size_bytes": 325,
+      "sha256": "99c774c76c794ec58997b256e5efb7051d041761fe7fefa1ce86bb5d160b1432"
+    },
+    {
+      "path": "run_all.R",
+      "size_bytes": 2639,
+      "sha256": "b5901eda8bf49a466c0cfbcf6b2bc9b4fc208c1a54d2f3fc7f4c460cab3923ff"
+    },
+    {
+      "path": "scripts/00_check_dependencies.R",
+      "size_bytes": 757,
+      "sha256": "dab3f77d34697bb6f3e875712821d97698f188378e52fd3e6d9279903ed90566"
+    },
+    {
+      "path": "scripts/00_configure_local_data.R",
+      "size_bytes": 2448,
+      "sha256": "08e9fdcf8d73807a0ac4f1ac2ac9586becb2ff9a58a138650c06eb78f7291f5e"
+    },
+    {
+      "path": "scripts/00_install_packages.R",
+      "size_bytes": 528,
+      "sha256": "8ff37674185df897d604e6feb89ceac27a45c456ae958fcc24854642398fa028"
+    },
+    {
+      "path": "scripts/01_inspect_input_structure.R",
+      "size_bytes": 2616,
+      "sha256": "9776529111d7d33530c63b041a4c261042d7ffe0da170492673903e0359a7f69"
+    },
+    {
+      "path": "scripts/02_clean_and_recode.R",
+      "size_bytes": 11357,
+      "sha256": "49ac8651c5cf0968570143678771a1f909133a512b7d64f2a3dead8231ba33cc"
+    },
+    {
+      "path": "scripts/03_quality_checks.R",
+      "size_bytes": 3135,
+      "sha256": "f692abf9b8b0ca81bbef82d9a69da00d17b27ff52f3870311e0e53757d577943"
+    },
+    {
+      "path": "scripts/04_logistic_regression.R",
+      "size_bytes": 4062,
+      "sha256": "39af1dd0a32e329f36265f6fe1971e0851fe99f7faf49198e3f6a449a04de177"
+    },
+    {
+      "path": "scripts/05_predicted_probabilities.R",
+      "size_bytes": 5395,
+      "sha256": "130b8d8982c5bc50c07cc63dc5d1809b49d06d8f233c20bb3191955d2750e970"
+    },
+    {
+      "path": "scripts/99_pre_publish_check.R",
+      "size_bytes": 2420,
+      "sha256": "6659c5123fe4076de3dd099e7fabc23028c510283f99eedc2cd4ddac9be059d3"
+    },
+    {
+      "path": "tests/testthat/test-input-mapping.R",
+      "size_bytes": 1993,
+      "sha256": "fa734f3893c23c37d3ad1063bddc2fd85919ca5c09a57f815369a670db541a19"
+    },
+    {
+      "path": "tests/testthat/test-model-workflow.R",
+      "size_bytes": 2451,
+      "sha256": "b1af0ad00e1fce65fa176ce05370899d95b0c6210eae6c04909c136332c03834"
+    },
+    {
+      "path": "tests/testthat/test-pf10-scoring.R",
+      "size_bytes": 1197,
+      "sha256": "1d55a2ecda2e3d22c7a63b69265ae7fadf52d4ba1a3dfcb3235e0a3bba0fd47e"
+    },
+    {
+      "path": "tests/testthat/test-recoding.R",
+      "size_bytes": 988,
+      "sha256": "f345c1d1124796af0df506e669a3389886e17375253c9ff160976173437664eb"
+    },
+    {
+      "path": "tests/testthat.R",
+      "size_bytes": 116,
+      "sha256": "0dd96b69aefc6121fa3bfbf57e6b7f474ea6bb0f7ff3ab1bc8368c0115aac86b"
+    }
+  ]
+}

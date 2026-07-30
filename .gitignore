@@ -1,0 +1,66 @@
+# R and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+config.R
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ----------------------------------------------------------------------
+# CONFIDENTIAL DATA: never commit raw, processed or derived datasets
+# ----------------------------------------------------------------------
+data-raw/*
+data/*
+!data-raw/README.md
+!data/README.md
+
+# Generated models, tables and figures
+outputs/*
+figures/*
+!outputs/README.md
+!figures/README.md
+
+# Common data, model, archive and output formats anywhere in the repo
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.sav
+*.dta
+*.sas7bdat
+*.rds
+*.Rds
+*.rda
+*.RData
+*.parquet
+*.feather
+*.fst
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# Generated visual outputs
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.pdf
+*.svg
+
+# Temporary files
+*.log
+*.tmp
+~$*

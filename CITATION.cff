@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use or adapt the analytical workflow."
+title: "Built Environment and Physical Functioning: Reproducible R Analysis"
+type: software
+authors:
+  - family-names: Molaei
+    given-names: Pouya
+version: 2.0.0
+date-released: 2026-07-30
+license: MIT
